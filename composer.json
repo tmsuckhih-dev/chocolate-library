@@ -1,0 +1,21 @@
+{
+    "name": "tatjana/chocolate-library",
+    "description": "Chocolate factory library",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Tatjana\\ChocolateLibrary\\": "src/"
+        }
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.0",
+        "phpstan/phpstan": "^1.0"
+    },
+    "extra": {
+        "phpstan": {
+            "includes": [
+                "../new-project/vendor/autoload.php"
+            ]
+        }
+    }
+}
